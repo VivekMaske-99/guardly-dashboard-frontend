@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0F1419;
+  font-family: Inter, system-ui, sans-serif;
+  color: #F1F5F9;
+  overflow-x: hidden;
+}
+
+
+/* Remove anchor default colors */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Smooth text rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
